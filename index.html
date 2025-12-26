@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TITAN ELITE | High-Performance Fitness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#" class="nav-logo">TITAN<span>ELITE</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#trainers">Coaches</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#pricing">Plans</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+<section class="hero-section">
+    <div class="hero-content">
+        <span class="section-tag">Forging Greatness Since 2012</span>
+        <h1>UNLEASH YOUR INNATE POWER</h1>
+        <p>Join the elite tier of fitness. We provide the atmosphere, the gear, and the coaching. You provide the grit.</p>
+        <div class="hero-btns">
+            <a href="#pricing" class="btn btn-primary">Start Training</a>
+            <a href="#programs" class="btn btn-outline">Explore Classes</a>
+        </div>
+    </div>
+</section>
+<section id="about">
+    <div class="about-grid">
+        <div class="about-image">
+            <img src="./assets/floor.avif" alt="Gym Floor">
+        </div>
+        <div class="about-content">
+            <span class="section-tag">The Philosophy</span>
+            <h2>NOT JUST A GYM. A BATTLEGROUND.</h2>
+            <p>We believe fitness is a discipline, not a hobby. Our facility is designed for those who want to push boundaries and redefine their limits.</p>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h4>ELITE COACHING</h4>
+                    <p>World-class athletes guiding your every move.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>PREMIUM GEAR</h4>
+                    <p>Custom-built strength and recovery systems.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="programs">
+    <div style="text-align: center; margin-bottom: 60px;">
+        <span class="section-tag">Training Zones</span>
+        <h2>SPECIALIZED PROGRAMS</h2>
+    </div>
+    <div class="programs-grid">
+        <div class="program-card">
+            <div class="program-img">
+                <img src="./assets/lady1.avif" alt="Powerlifting">
+            </div>
+            <div class="program-info">
+                <h3>Powerlifting</h3>
+                <p>Master the big three with specialized racks and professional spotting.</p>
+            </div>
+        </div>
+        <div class="program-card">
+            <div class="program-img">
+                <img src="./assets/pull1.avif" alt="HIIT">
+            </div>
+            <div class="program-info">
+                <h3>Metabolic HIIT</h3>
+                <p>High-intensity circuits designed to incinerate fat and build endurance.</p>
+            </div>
+        </div>
+        <div class="program-card">
+            <div class="program-img">
+                <img src="./assets/pull2.avif" alt="Bodybuilding">
+            </div>
+            <div class="program-info">
+                <h3>Aesthetic Sculpt</h3>
+                <p>Hypertrophy-focused training for maximum muscle definition.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="trainers">
+    <div style="text-align: center; margin-bottom: 60px;">
+        <span class="section-tag">The Masters</span>
+        <h2>EXPERT COACHES</h2>
+    </div>
+    <div class="trainers-staggered">
+        <div class="trainer-card">
+            <img src="./assets/trainer1.jpg" alt="Trainer">
+            <div class="trainer-overlay">
+                <h3>Marcus Thorne</h3>
+                <p>Strength Lead</p>
+            </div>
+        </div>
+        <div class="trainer-card">
+            <img src="./assets/trainer2lady.jpg" alt="Trainer">
+            <div class="trainer-overlay">
+                <h3>Sarah Jenkins</h3>
+                <p>Mobility Specialist</p>
+            </div>
+        </div>
+        <div class="trainer-card">
+            <img src="./assets/trainer3.jpg" alt="Trainer">
+            <div class="trainer-overlay">
+                <h3>Leo Vane</h3>
+                <p>Conditioning Expert</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="results">
+    <div class="results-container">
+        <span class="section-tag">Transformation</span>
+        <h2>REAL WORK. REAL RESULTS.</h2>
+        <div class="comparison-slider">
+            <div class="img-before">
+                <img src="./assets/after11.jpg" alt="Before">
+            </div>
+            <div class="img-after" id="after-img">
+                <img src="./assets/notnow.jpg" alt="After">
+            </div>
+            <input type="range" min="0" max="100" value="50" class="slider-control" id="compare-slider">
+        </div>
+    </div>
+</section>
+<section id="pricing">
+    <div style="text-align: center; margin-bottom: 60px;">
+        <span class="section-tag">Membership</span>
+        <h2>CHOOSE YOUR PATH</h2>
+    </div>
+    <div class="pricing-grid">
+        <div class="price-card">
+            <div class="price-header">
+                <h3>ROOKIE</h3>
+            </div>
+            <div class="price-amount">$49<span>/mo</span></div>
+            <ul class="price-features">
+                <li>24/7 Gym Access</li>
+                <li>Standard Locker Room</li>
+                <li>Basic Equipment</li>
+            </ul>
+            <button class="btn btn-outline btn-join">Join Now</button>
+        </div>
+        <div class="price-card featured">
+            <div class="price-header">
+                <h3>ELITE</h3>
+            </div>
+            <div class="price-amount">$89<span>/mo</span></div>
+            <ul class="price-features">
+                <li>All Rookie Features</li>
+                <li>Group Classes Included</li>
+                <li>Recovery Suite Access</li>
+                <li>Monthly Guest Pass</li>
+            </ul>
+            <button class="btn btn-primary btn-join">Join Now</button>
+        </div>
+        <div class="price-card">
+            <div class="price-header">
+                <h3>TITAN</h3>
+            </div>
+            <div class="price-amount">$149<span>/mo</span></div>
+            <ul class="price-features">
+                <li>All Elite Features</li>
+                <li>1-on-1 Personal Training</li>
+                <li>Custom Nutrition Plan</li>
+                <li>VIP Priority Booking</li>
+            </ul>
+            <button class="btn btn-outline btn-join">Join Now</button>
+        </div>
+    </div>
+</section>
+<section id="testimonials">
+    <div class="testimonial-slider">
+        <div class="testimonial-track">
+            <div class="testimonial-slide">
+                <blockquote>"TITAN ELITE changed how I view training. It's not just a gym, it's a family of high-performers."</blockquote>
+                <div class="user-meta">
+                    <img src="./assets/reveiw1.jpg" alt="User">
+                    <div>
+                        <strong>David Chen</strong>
+                        <p>Member for 2 years</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <blockquote>"The recovery suite alone is worth the membership. My performance has skyrocketed."</blockquote>
+                <div class="user-meta">
+                    <img src="./assets/reveiw2.jpg" alt="User">
+                    <div>
+                        <strong>Elena Rodriguez</strong>
+                        <p>Competitive Athlete</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="gallery">
+    <div class="gallery-grid">
+        <div class="gallery-item wide">
+            <img src="./assets/demo1.avif" alt="Gym">
+        </div>
+        <div class="gallery-item tall">
+            <img src="./assets/demo2.avif" alt="Gym">
+        </div>
+        <div class="gallery-item">
+            <img src="./assets/demo3.avif" alt="Gym">
+        </div>
+        <div class="gallery-item">
+            <img src="./assets/demo4.avif" alt="Gym">
+        </div>
+        <div class="gallery-item wide">
+            <img src="./assets/demo5.avif" alt="Gym">
+        </div>
+    </div>
+</section>
+<section>
+    <div class="cta-box">
+        <span class="section-tag">Ready to start?</span>
+        <h2>STOP WAITING. START EVOLVING.</h2>
+        <p style="margin-bottom: 30px; color: var(--text-sub);">Your first session is on us. Experience the elite difference.</p>
+        <a href="#" class="btn btn-primary">Claim Free Session</a>
+    </div>
+</section>
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <a href="#" class="nav-logo">TITAN<span>ELITE</span></a>
+            <p style="margin-top: 20px; color: var(--text-sub);">The world's premier destination for high-performance training. Built for the dedicated.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#trainers">Coaches</a></li>
+                <li><a href="#pricing">Membership</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Location</h4>
+            <p style="color: var(--text-sub);">102nd Elite Way,<br>New York, NY 10001<br>+1 (555) 000-1111</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2024 TITAN ELITE PERFORMANCE. ALL RIGHTS RESERVED.
+    </div>
+</footer>
+<div class="modal" id="join-modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2 style="margin-bottom: 20px;">BECOME A TITAN</h2>
+        <form id="contact-form">
+            <div style="margin-bottom: 15px;">
+                <input type="text" placeholder="Full Name" style="width: 100%; padding: 12px; border-radius: 5px; border: 1px solid var(--text-muted); background: var(--bg-surface-light); color: white;">
+            </div>
+            <div style="margin-bottom: 15px;">
+                <input type="email" placeholder="Email Address" style="width: 100%; padding: 12px; border-radius: 5px; border: 1px solid var(--text-muted); background: var(--bg-surface-light); color: white;">
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Claim My Spot</button>
+        </form>
+    </div>
+</div>
+</body>
+<script src="./app.js"></script>
+</html>
